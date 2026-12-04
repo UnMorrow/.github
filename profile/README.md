@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://unmorrowgame.com"><img src="banner.png" alt="Unmorrow: the sun didn't die. We hid it." width="100%"></a>
+  <a href="https://unmorrowgame.com"><img src="hero-key.BXCPVDMd_Zh6pAR.webp" alt="Unmorrow: the sun didn't die. We hid it." width="100%"></a>
 </p>
 
 <h3 align="center">The sun didn't die. We hid it.</h3>
