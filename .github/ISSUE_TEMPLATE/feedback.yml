@@ -1,0 +1,15 @@
+name: Feedback
+description: How the game feels, ideas, balance, anything else.
+labels: [feedback]
+body:
+  - type: textarea
+    id: notes
+    attributes:
+      label: Your notes
+      description: Controls, difficulty, pacing, skills, loot, what you'd like to see.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Game version (optional)

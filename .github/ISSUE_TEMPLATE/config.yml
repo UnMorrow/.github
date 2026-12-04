@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and chat
+    url: https://discord.gg/VSq7ED5fna
+    about: Ask on our Discord.
+  - name: Account, purchases or privacy
+    url: https://unmorrowgame.com/support/
+    about: Write to support; please don't post account details in a public issue.
+  - name: A security problem
+    url: https://github.com/Unmorrow/.github/blob/main/SECURITY.md
+    about: Please email it to us, don't open a public issue.
